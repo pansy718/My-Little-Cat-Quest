@@ -1,0 +1,6 @@
+{
+  "name": "마이 리틀 캣 퀘스트",
+  "description": "반응형 힐링 고양이 인터랙티브 케어 & 힐링 대화 퀘스트 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
